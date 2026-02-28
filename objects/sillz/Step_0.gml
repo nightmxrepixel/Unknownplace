@@ -1,0 +1,37 @@
+x_speed=0;
+y_speed+=grav;
+
+
+if (keyboard_check(vk_left) || keyboard_check(vk_right)) {
+	sprite_index = walkingg
+} else {
+	sprite_index = neutrall
+}
+
+if keyboard_check(vk_right){
+	x_speed = movement_speed;
+	image_xscale=1;
+}else if keyboard_check(vk_left){
+	x_speed = -movement_speed;
+	image_xscale=-1;
+}
+	
+
+if(place_meeting(x,y+1,oSolid)){
+	if (keyboard_check(vk_up)){
+		y_speed = -10
+	} else {
+		y_speed = 0
+	}
+}
+if(place_meeting(x,y+1,solid2)){
+	if (keyboard_check(vk_up)){
+		y_speed = -10
+	} else {
+		y_speed = 0
+	}
+}
+
+
+
+move_and_collide(x_speed,y_speed,oSolid);	
